@@ -1,0 +1,47 @@
+site_name: Documentación Taller MkDocs
+site_description: Sitio de documentación creado con MkDocs y publicado en GitHub Pages
+site_author: Carlos Domínguez
+
+theme:
+  name: material
+  language: es
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - search.highlight
+    - content.code.copy
+  palette:
+    - scheme: default
+      primary: blue
+      accent: indigo
+
+nav:
+  - Inicio: index.md
+  - Instalación: instalacion.md
+  - Guía de uso: guia.md
+  - Referencia técnica: referencia.md
+
+plugins:
+  - search
+  - git-revision-date-localized:
+      fallback_to_build_date: true
+      locale: es
+      type: date
+  - minify:
+      minify_html: true
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - toc:
+      permalink: "#"
